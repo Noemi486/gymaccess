@@ -8,6 +8,10 @@ especificaciones) y Claude Code.
 
 **Estado:** Sprints 1, 2 y 3 terminados. 546 pruebas del backend y 433 del frontend en verde.
 
+**En línea (demostración):** https://gymaccess-production-16af7a17.up.railway.app
+Alojado en Railway (prueba gratuita) con su propia base MySQL, sin datos reales. Aviso de
+privacidad: https://gymaccess-production-16af7a17.up.railway.app/aviso-privacidad
+
 ## Qué hace
 
 | Módulo | Qué incluye |
@@ -82,6 +86,20 @@ Si `DB_NAME` no termina en `_test`, las pruebas de integración se niegan a ejec
 `npm run respaldo` en `backend/` crea `gymaccess_AAAA-MM-DD_HHMM.sql` en `RESPALDO_DIR` con un usuario
 de MySQL de solo lectura y conserva los últimos 7. Cómo programarlo a las 23:00 en Windows y cómo
 restaurarlo: [docs/respaldo.md](docs/respaldo.md).
+
+## Despliegue en Railway
+
+Un solo servicio compila el frontend y arranca el backend, que entrega las pantallas y la API
+en el mismo dominio con HTTPS (la cámara lo exige). La base es un servicio MySQL aparte.
+
+1. Servicio MySQL: cargar `01`, `02` y `03` **solo sobre la base vacía de Railway** y crear
+   `gymaccess_app` con `database/scripts/crear-usuario-app-railway.sql` (SELECT, INSERT, UPDATE).
+2. Servicio desde GitHub, rama `feature/sprint-3`, sin directorio raíz. `npm run build` y
+   `npm start` del `package.json` raíz.
+3. Variables: `DB_HOST=${{MySQL.MYSQLHOST}}`, `DB_PORT=${{MySQL.MYSQLPORT}}`, `DB_USER`,
+   `DB_PASSWORD`, `DB_NAME=gymaccess`, `JWT_SECRET`, `FACE_KEY`, `NODE_ENV=production`
+   (valores generados al azar, nunca en el repositorio).
+4. Administrador con `database/scripts/crear-admin.js` y luego quitar el acceso público del MySQL.
 
 ## Documentación
 

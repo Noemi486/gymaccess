@@ -108,3 +108,9 @@ Funcionalidad **003 — Sprint 2**, en la rama `feature/sprint-2`.
   - Pruebas al cierre de la fase 8: backend 543 pasan y 1 omitida (0 fallos); frontend 403 pasan.
   - Jira: épica SOL12345-15 (Sprint 3) con 8 historias (SOL12345-16 a -23) en Finalizada con su evidencia; las historias del Sprint 2 ya terminadas (-3, -6, -7, -11, -12, -13) pasadas a Finalizada con comentario de evidencia; SOL12345-4 en "En curso" por el relevador.
   - Pruebas finales (T029): backend 546 pasan y 1 omitida (0 fallos) sobre `gymaccess_test`; frontend 433 pasan (33 archivos); `npm run build` compila.
+
+- **2026-11-27/30** — Despliegue y aviso de privacidad:
+  - App en línea en Railway: https://gymaccess-production-16af7a17.up.railway.app (un solo servicio: el backend entrega `frontend/dist`; MySQL aparte con las 14 tablas, `gymaccess_app` sin DELETE, administrador inicial). Acceso público del MySQL retirado y claves (`JWT_SECRET`, `FACE_KEY`, contraseña de `gymaccess_app`) regeneradas tras el despliegue.
+  - Aviso de privacidad integral (GAGP-29) en `/aviso-privacidad`, público, enlazado desde el inicio de sesión y desde la casilla de consentimiento del registro facial. Datos del responsable pendientes de completar por el gimnasio.
+  - Pendiente: correr `npm test` del frontend en la máquina del equipo (la prueba nueva no se pudo ejecutar en el entorno de Claude).
+
