@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useEffect, useState } from 'react';
 import { ErrorApi, solicitar } from '../api/cliente.js';
 import { useCamara } from '../hooks/useCamara.js';
@@ -91,7 +92,13 @@ export default function RegistrarRostro({ cliente, onCerrar, onGuardado }) {
 
         <label className="casilla">
           <input type="checkbox" checked={consentimiento} onChange={(e) => setConsentimiento(e.target.checked)} />
-          El cliente autoriza el registro de su rostro para controlar el acceso al gimnasio.
+          <span>
+            El cliente leyó el{' '}
+            <Link to="/aviso-privacidad" target="_blank" rel="noopener noreferrer">
+              aviso de privacidad
+            </Link>{' '}
+            y autoriza el registro de su rostro (dato biométrico) para controlar el acceso al gimnasio.
+          </span>
         </label>
         <p className="texto-suave">
           No se guarda ninguna foto: solo una representación numérica cifrada que se usa únicamente para identificar al cliente en la entrada.

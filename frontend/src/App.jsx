@@ -13,6 +13,7 @@ import Clientes from './pages/Clientes.jsx';
 import EstacionAcceso from './pages/EstacionAcceso.jsx';
 import Inicio from './pages/Inicio.jsx';
 import Login from './pages/Login.jsx';
+import AvisoPrivacidad from './pages/AvisoPrivacidad.jsx';
 import NoEncontrado from './pages/NoEncontrado.jsx';
 import SinPermiso from './pages/SinPermiso.jsx';
 import TiposMembresia from './pages/TiposMembresia.jsx';
@@ -38,6 +39,8 @@ function Rutas() {
   return (
     <Routes>
       <Route path="/login" element={<Login />} />
+      {/* Pública: el aviso se puede leer sin iniciar sesión */}
+      <Route path="/aviso-privacidad" element={<AvisoPrivacidad />} />
 
       {/* La estación de acceso es pantalla completa: va FUERA del Layout (sin menú ni encabezado) */}
       <Route

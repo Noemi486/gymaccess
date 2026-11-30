@@ -2581,3 +2581,35 @@ a.campana-aviso:hover {
     padding: var(--espacio-3) var(--espacio-4);
   }
 }
+
+/* Aviso de privacidad (página pública) */
+.aviso-privacidad {
+  min-height: 100vh;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  padding: var(--espacio-12) var(--espacio-6);
+}
+.aviso-privacidad article {
+  max-width: 760px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.aviso-privacidad h1 {
+  font-size: var(--texto-2xl);
+  margin: 0 0 var(--espacio-2);
+}
+.aviso-privacidad h2 {
+  font-size: var(--texto-lg);
+  margin: var(--espacio-6) 0 var(--espacio-2);
+}
+.aviso-privacidad ul {
+  padding-left: var(--espacio-6);
+}
+.aviso-privacidad a,
+.login-olvido a,
+.casilla a {
+  color: var(--color-acento);
+}
+.aviso-volver {
+  margin: 0 0 var(--espacio-6);
+}

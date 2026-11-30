@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Navigate, useNavigate } from 'react-router-dom';
+import { Navigate, useNavigate, Link } from 'react-router-dom';
 import { Dumbbell } from 'lucide-react';
 import { ErrorApi } from '../api/cliente.js';
 import { useAuth } from '../context/AuthContext.jsx';
@@ -105,6 +105,9 @@ export default function Login() {
           </form>
 
           <p className="login-olvido">¿Problemas para entrar? Pide ayuda en recepción</p>
+          <p className="login-olvido">
+            <Link to="/aviso-privacidad">Aviso de privacidad</Link>
+          </p>
         </div>
       </section>
     </main>
