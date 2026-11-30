@@ -2603,7 +2603,11 @@ a.campana-aviso:hover {
   margin: var(--espacio-6) 0 var(--espacio-2);
 }
 .aviso-privacidad ul {
+  list-style: disc;
   padding-left: var(--espacio-6);
+}
+.aviso-privacidad li {
+  margin-bottom: var(--espacio-2);
 }
 .aviso-privacidad a,
 .login-olvido a,

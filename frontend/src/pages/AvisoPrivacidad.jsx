@@ -65,8 +65,8 @@ export default function AvisoPrivacidad() {
         <h2>4. Dato biométrico y consentimiento expreso</h2>
         <p>
           El reconocimiento facial es <strong>opcional</strong>. Solo se registra tu rostro si das tu
-          consentimiento expreso, que el personal marca en el sistema en tu presencia. Si no lo autorizas,
-          el personal registra tu entrada de forma manual y conservas todos tus servicios. Puedes retirar
+          consentimiento expreso, que el personal marca en el sistema en tu presencia. Si no lo autorizas, el personal de
+          recepción te da acceso revisando tu membresía en el sistema y conservas todos tus servicios. Puedes retirar
           tu consentimiento en cualquier momento; en ese caso tu registro facial se desactiva.
         </p>
 
