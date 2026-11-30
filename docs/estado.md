@@ -114,3 +114,4 @@ Funcionalidad **003 — Sprint 2**, en la rama `feature/sprint-2`.
   - Aviso de privacidad integral (GAGP-29) en `/aviso-privacidad`, público, enlazado desde el inicio de sesión y desde la casilla de consentimiento del registro facial. Datos del responsable pendientes de completar por el gimnasio.
   - Pendiente: correr `npm test` del frontend en la máquina del equipo (la prueba nueva no se pudo ejecutar en el entorno de Claude).
 
+  - Recorridos manuales T030 (spec 004) y T088 (spec 003) hechos en la app en línea con datos de prueba: rostro registrado con consentimiento y enlace al aviso, rechazo "Pago pendiente", entrada autorizada tras pagar, "Salida registrada", rutina, objetivo y avance creados por el entrenador, y "Sin permiso" del recepcionista en `/usuarios`.
